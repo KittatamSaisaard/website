@@ -39,7 +39,7 @@ export default function About() {
           }}
         >
             <Typography sx={{color: '#589ebf', textAlign: 'center', m: 5, fontWeight: 1, fontSize: 35}}>
-              My Skills
+              Notable Skills
             </Typography>
             <Box
                   sx={{
