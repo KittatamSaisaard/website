@@ -258,25 +258,25 @@ export default function Default(props) {
                   options={{ cursorChar: "|", loop: true }}
                   getBeforeInit={(instance) => {
                     instance
-                      .pause(750)
-                      .type("A <b>Computer Science</b> Graduate 💻", {
-                        speed: 50,
-                        lifeLike: true,
-                      })
-                      .pause(750)
-                      .delete(1)
-                      .pause(200)
-                      .type("with a Major in <b>Artifical Intelligence</b> 🤖", {
-                        speed: 40,
-                        lifeLike: true,
-                      })
-                      .pause(750)
-                      .delete(1, { deleteSpeed: 15, lifeLike: true })
-                      .pause(200)
-                      .type("from The <b>University of Adelaide</b> 🏫", {
-                        speed: 40,
-                        lifeLike: true,
-                      })
+                      // .pause(750)
+                      // .type("A <b>Computer Science</b> Graduate 💻", {
+                      //   speed: 50,
+                      //   lifeLike: true,
+                      // })
+                      // .pause(750)
+                      // .delete(1)
+                      // .pause(200)
+                      // .type("with a Major in <b>Artifical Intelligence</b> 🤖", {
+                      //   speed: 40,
+                      //   lifeLike: true,
+                      // })
+                      // .pause(750)
+                      // .delete(1, { deleteSpeed: 15, lifeLike: true })
+                      // .pause(200)
+                      // .type("from The <b>University of Adelaide</b> 🏫", {
+                      //   speed: 40,
+                      //   lifeLike: true,
+                      // })
                       .pause(1000)
                       .delete(98, { deleteSpeed: 5, lifeLike: true })
                       .pause(200)
